@@ -1,0 +1,1157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>通穴录_经络穴位档案_针灸推拿学习录</title>
+<meta name="description" content="通穴录收录十二正经与奇经八脉的穴位档案、取穴定位与配伍要点，提供经络循行图说、针灸推拿入门路径与常见症候配穴参考，适合中医学生与养生爱好者查阅。">
+<meta name="keywords" content="经络穴位档案,十二正经循行,取穴定位,针灸推拿入门,配穴思路">
+<style>
+:root{
+  --ink:#1d2a2b;
+  --ink-soft:#41565a;
+  --muted:#6d8388;
+  --line:#d8e2df;
+  --bg:#f5f7f4;
+  --panel:#ffffff;
+  --jade:#15695c;
+  --jade-deep:#0d4a41;
+  --jade-soft:#e3efeb;
+  --gold:#b4802f;
+  --gold-soft:#f6edda;
+  --radius:10px;
+  --radius-sm:6px;
+  --shadow:0 2px 10px rgba(21,105,92,.07);
+  --shadow-lg:0 10px 30px rgba(21,105,92,.12);
+  --announce-h:38px;
+  --header-h:64px;
+  --maxw:1360px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:"Noto Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;line-height:1.35;margin:0}
+p{margin:0 0 1em}
+a{color:var(--jade);text-decoration:none}
+a:hover{color:var(--jade-deep);text-decoration:underline}
+img{max-width:100%;display:block}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+li{margin-bottom:.35em}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:60}
+.announce{
+  height:var(--announce-h);line-height:var(--announce-h);
+  background:var(--jade-deep);color:#e8f3ef;font-size:13.5px;
+  display:flex;align-items:center;gap:10px;
+  padding:0 20px;overflow:hidden;white-space:nowrap;
+}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:#7fd6bd;flex:none;box-shadow:0 0 0 3px rgba(127,214,189,.22)}
+.announce strong{color:#fff;font-weight:600}
+.announce .ann-more{margin-left:auto;color:#a9d8ca;font-size:12.5px;flex:none}
+.announce .ann-more:hover{color:#fff;text-decoration:none}
+@media(max-width:640px){.announce{font-size:12px;padding:0 12px}.announce .ann-more{display:none}}
+
+.site-header{
+  height:var(--header-h);background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;
+  padding:0 20px;gap:24px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-size:19px;font-weight:700;letter-spacing:.12em;color:var(--jade-deep)}
+.brand-sub{font-size:10.5px;letter-spacing:.22em;color:var(--muted);font-family:system-ui,sans-serif}
+.main-nav{display:flex;gap:2px;margin-left:8px;flex-wrap:nowrap;overflow:auto;scrollbar-width:none}
+.main-nav::-webkit-scrollbar{display:none}
+.main-nav a{
+  padding:6px 12px;border-radius:var(--radius-sm);font-size:14.5px;color:var(--ink-soft);
+  white-space:nowrap;font-family:system-ui,"Microsoft YaHei",sans-serif;
+}
+.main-nav a:hover{background:var(--jade-soft);color:var(--jade-deep);text-decoration:none}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+.search-box{display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:4px 12px;transition:.2s}
+.search-box:focus-within{border-color:var(--jade);background:#fff;box-shadow:0 0 0 3px rgba(21,105,92,.1)}
+.search-box input{border:0;background:transparent;outline:none;font-size:13.5px;width:130px;font-family:system-ui,sans-serif;color:var(--ink)}
+.search-box svg{flex:none;color:var(--muted)}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--jade);color:#fff;border:0;border-radius:20px;
+  padding:7px 16px;font-size:13.5px;cursor:pointer;font-family:system-ui,sans-serif;
+  transition:.2s;
+}
+.btn-primary:hover{background:var(--jade-deep);color:#fff;text-decoration:none}
+@media(max-width:1024px){
+  .search-box{display:none}
+  .main-nav a{padding:6px 9px;font-size:13.5px}
+}
+@media(max-width:740px){
+  .site-header{gap:12px;padding:0 12px}
+  .brand-sub{display:none}
+  .main-nav{display:none}
+  .header-tools .btn-primary{padding:6px 12px;font-size:12.5px}
+}
+
+/* 移动端频道横条 */
+.channel-bar{
+  display:none;background:#fff;border-bottom:1px solid var(--line);
+  overflow-x:auto;white-space:nowrap;padding:0 12px;scrollbar-width:none;
+}
+.channel-bar::-webkit-scrollbar{display:none}
+.channel-bar a{
+  display:inline-block;padding:10px 12px;font-size:13.5px;color:var(--ink-soft);
+  font-family:system-ui,"Microsoft YaHei",sans-serif;
+}
+.channel-bar a:hover{color:var(--jade);text-decoration:none}
+@media(max-width:740px){.channel-bar{display:block}}
+
+/* 锚点偏移 */
+section[id],div[id]{scroll-margin-top:calc(var(--announce-h) + var(--header-h) + 12px)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(21,105,92,.10),transparent 70%),
+    radial-gradient(600px 320px at 6% 92%,rgba(180,128,47,.09),transparent 70%),
+    linear-gradient(180deg,#fbfcf9,#f2f6f2);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:52px 24px 56px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.18em;color:var(--jade);
+  border:1px solid rgba(21,105,92,.28);border-radius:20px;
+  padding:3px 13px;margin-bottom:18px;font-family:system-ui,sans-serif;
+}
+.hero h1{
+  font-size:clamp(44px,6vw,68px);
+  letter-spacing:.14em;color:var(--jade-deep);
+  margin:0 0 6px;font-weight:700;
+}
+.hero h1 .seal{
+  display:inline-block;vertical-align:super;margin-left:10px;
+  font-size:13px;letter-spacing:.1em;color:#fff;background:var(--gold);
+  border-radius:4px;padding:2px 7px;font-weight:400;
+  font-family:system-ui,sans-serif;transform:translateY(-6px);
+}
+.hero-lead{
+  font-size:16.5px;color:var(--ink-soft);max-width:34em;margin:14px 0 24px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--jade);color:var(--jade);border-radius:20px;
+  padding:7px 16px;font-size:13.5px;font-family:system-ui,sans-serif;
+  background:#fff;transition:.2s;
+}
+.btn-ghost:hover{background:var(--jade-soft);text-decoration:none;color:var(--jade-deep)}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.hero-stats .s{display:flex;flex-direction:column}
+.hero-stats .n{font-size:22px;font-weight:700;color:var(--jade-deep);line-height:1.2;font-family:Georgia,serif}
+.hero-stats .l{font-size:12px;color:var(--muted);letter-spacing:.08em;font-family:system-ui,sans-serif}
+
+.hero-visual{position:relative;display:flex;justify-content:center;align-items:center;min-height:340px}
+.hero-visual svg{width:100%;max-width:420px;height:auto;filter:drop-shadow(0 12px 26px rgba(13,74,65,.14))}
+.hero-tag{
+  position:absolute;background:#fff;border:1px solid var(--line);border-radius:8px;
+  padding:7px 12px;font-size:12.5px;color:var(--ink-soft);box-shadow:var(--shadow);
+  font-family:system-ui,sans-serif;white-space:nowrap;
+}
+.hero-tag.t1{top:6%;left:-2%}
+.hero-tag.t2{bottom:14%;right:-4%}
+.hero-tag.t3{bottom:0;left:8%}
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:26px;padding:36px 20px 42px}
+  .hero-visual{order:2;min-height:260px}
+  .hero-tag.t1,.hero-tag.t2,.hero-tag.t3{display:none}
+}
+
+/* ============ 布局：左侧单栏 ============ */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:34px 24px 0;
+  display:grid;grid-template-columns:218px minmax(0,1fr);gap:36px;align-items:start;
+}
+.side-nav{
+  position:sticky;top:calc(var(--announce-h) + var(--header-h) + 20px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 14px;box-shadow:var(--shadow);
+}
+.side-nav h2{
+  font-size:13px;letter-spacing:.16em;color:var(--muted);
+  margin:0 0 12px;font-weight:400;font-family:system-ui,sans-serif;
+}
+.side-nav ul{list-style:none;padding:0;margin:0}
+.side-nav li{margin-bottom:2px}
+.side-nav a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 10px;border-radius:var(--radius-sm);font-size:14px;color:var(--ink-soft);
+  font-family:system-ui,"Microsoft YaHei",sans-serif;transition:.15s;
+}
+.side-nav a:hover{background:var(--jade-soft);color:var(--jade-deep);text-decoration:none}
+.side-nav .cnt{font-size:11.5px;color:var(--muted);font-family:Georgia,serif}
+.side-note{
+  margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);
+  font-size:12.5px;color:var(--muted);line-height:1.7;
+}
+.side-note strong{color:var(--jade);font-weight:600}
+@media(max-width:1024px){
+  .layout{grid-template-columns:1fr;gap:24px;padding:26px 18px 0}
+  .side-nav{position:static;display:none}
+}
+
+/* ============ 通用板块 ============ */
+.section{margin-bottom:46px}
+.sec-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:21px;letter-spacing:.05em;color:var(--jade-deep);position:relative;
+  padding-left:14px;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;
+  border-radius:2px;background:linear-gradient(180deg,var(--jade),var(--gold));
+}
+.sec-desc{font-size:13.5px;color:var(--muted);font-family:system-ui,sans-serif;margin-left:auto}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow);
+}
+.overview p{color:var(--ink-soft);font-size:15.5px;text-align:justify}
+.overview p:last-child{margin-bottom:0}
+.overview .ov-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px;
+  padding-top:20px;border-top:1px dashed var(--line);
+}
+.ov-item{background:var(--jade-soft);border-radius:var(--radius-sm);padding:12px 14px}
+.ov-item b{display:block;font-size:14px;color:var(--jade-deep);margin-bottom:2px}
+.ov-item span{font-size:12.5px;color:var(--ink-soft);font-family:system-ui,sans-serif;line-height:1.6}
+@media(max-width:740px){.overview{padding:20px}.overview .ov-grid{grid-template-columns:1fr}}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:1024px){.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.card-grid{grid-template-columns:1fr}}
+.acu-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.acu-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#bcd4cd}
+.acu-card .cover{position:relative;aspect-ratio:4/3;background:var(--jade-soft)}
+.acu-card .cover img{width:100%;height:100%;object-fit:cover}
+.acu-card .code{
+  position:absolute;left:10px;top:10px;background:rgba(13,74,65,.88);color:#eaf5f1;
+  font-size:11.5px;letter-spacing:.06em;padding:2px 8px;border-radius:4px;
+  font-family:Georgia,serif;
+}
+.acu-card .body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.acu-card h3{font-size:16.5px;color:var(--jade-deep);margin-bottom:4px}
+.acu-card .type{
+  display:inline-block;font-size:11.5px;color:var(--gold);background:var(--gold-soft);
+  border-radius:4px;padding:1px 7px;margin-bottom:8px;font-family:system-ui,sans-serif;
+  letter-spacing:.04em;
+}
+.acu-card .look{font-size:13.5px;color:var(--ink-soft);line-height:1.68;flex:1;margin-bottom:10px}
+.acu-card .tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.acu-card .tags span{
+  font-size:11.5px;color:var(--jade);background:var(--jade-soft);
+  border-radius:20px;padding:1px 9px;font-family:system-ui,sans-serif;
+}
+.acu-card .meta{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:9px;
+  font-family:system-ui,sans-serif;
+}
+.acu-card .heat{color:var(--gold);font-weight:600}
+
+/* 最新更新列表 */
+.update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-list li{
+  list-style:none;display:flex;gap:14px;align-items:baseline;
+  padding:11px 18px;border-bottom:1px solid var(--line);font-size:14px;
+  transition:background .15s;
+}
+.update-list ul{list-style:none;padding:0;margin:0}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:#f7fbf9}
+.update-list .time{
+  flex:none;font-size:12.5px;color:var(--muted);width:52px;
+  font-family:system-ui,sans-serif;
+}
+.update-list .name{color:var(--jade-deep);font-weight:600;flex:none}
+.update-list .brief{color:var(--ink-soft);font-size:13.5px}
+@media(max-width:640px){
+  .update-list li{flex-wrap:wrap;gap:4px 10px;padding:10px 14px}
+  .update-list .brief{width:100%;padding-left:62px}
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:1024px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cat-item{
+  display:flex;flex-direction:column;gap:3px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 15px;transition:.2s;
+}
+.cat-item:hover{border-color:var(--jade);background:#f7fbf9;text-decoration:none;box-shadow:var(--shadow)}
+.cat-item b{font-size:15px;color:var(--jade-deep)}
+.cat-item span{font-size:12px;color:var(--muted);font-family:system-ui,sans-serif}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;box-shadow:var(--shadow);
+}
+.deep h3{
+  font-size:17px;color:var(--jade-deep);margin:22px 0 8px;
+  padding-left:11px;border-left:3px solid var(--gold);
+}
+.deep h3:first-of-type{margin-top:0}
+.deep p{font-size:15px;color:var(--ink-soft);text-align:justify}
+.deep ul{font-size:14.5px;color:var(--ink-soft)}
+.deep ul li::marker{color:var(--jade)}
+@media(max-width:740px){.deep{padding:20px 18px}}
+
+/* 体验路径 编号步骤 */
+.steps{counter-reset:st;display:grid;gap:12px}
+.step{
+  counter-increment:st;position:relative;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:16px 18px 16px 62px;
+}
+.step::before{
+  content:counter(st,decimal-leading-zero);
+  position:absolute;left:16px;top:15px;
+  width:32px;height:32px;border-radius:50%;
+  background:var(--jade-soft);color:var(--jade-deep);
+  font-family:Georgia,serif;font-size:14px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+}
+.step b{display:block;font-size:15px;color:var(--jade-deep);margin-bottom:3px}
+.step p{margin:0;font-size:13.8px;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  overflow:hidden;
+}
+.faq details[open]{border-color:#bcd4cd;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:13px 42px 13px 18px;font-size:15px;color:var(--jade-deep);
+  position:relative;list-style:none;font-weight:600;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:20px;color:var(--jade);font-family:system-ui,sans-serif;line-height:1;
+  transition:transform .2s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 18px 16px;font-size:14px;color:var(--ink-soft);line-height:1.75}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:740px){.comments{grid-template-columns:1fr}}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;font-size:13.8px;color:var(--ink-soft);
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;
+  background:var(--jade-soft);color:var(--jade-deep);
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-family:system-ui,sans-serif;font-weight:600;
+}
+.cmt .nick{font-size:13px;color:var(--jade-deep);font-weight:600;font-family:system-ui,sans-serif}
+.cmt .when{margin-left:auto;font-size:11.5px;color:var(--muted);font-family:system-ui,sans-serif}
+.cmt .on{color:var(--gold)}
+
+/* 资讯 */
+.news-list{display:grid;gap:14px}
+.news-item{
+  display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;transition:.2s;
+}
+.news-item:hover{border-color:#bcd4cd;box-shadow:var(--shadow)}
+.news-item img{width:150px;height:100px;object-fit:cover;border-radius:var(--radius-sm)}
+.news-item h3{font-size:15.5px;color:var(--jade-deep);margin-bottom:4px}
+.news-item .date{font-size:12px;color:var(--muted);font-family:system-ui,sans-serif;margin-bottom:4px}
+.news-item p{font-size:13.5px;color:var(--ink-soft);margin:0;line-height:1.68}
+@media(max-width:640px){
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:150px}
+}
+
+/* 相关推荐 标签索引 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rec-tags a{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);border-radius:20px;
+  padding:6px 15px;font-size:13.5px;color:var(--ink-soft);
+  font-family:system-ui,sans-serif;transition:.2s;
+}
+.rec-tags a:hover{border-color:var(--jade);color:var(--jade-deep);background:var(--jade-soft);text-decoration:none}
+.rec-tags a i{font-style:normal;color:var(--gold);font-size:12px}
+
+/* 榜单 + 时间线 */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}
+@media(max-width:900px){.two-col{grid-template-columns:1fr}}
+.board{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;box-shadow:var(--shadow);
+}
+.board h3{font-size:15.5px;color:var(--jade-deep);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.board h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.board ol{list-style:none;padding:0;margin:0;counter-reset:bd}
+.board li{
+  counter-increment:bd;display:flex;gap:12px;align-items:baseline;
+  padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px;
+}
+.board li:last-child{border-bottom:0}
+.board li::before{
+  content:counter(bd);flex:none;width:20px;height:20px;border-radius:4px;
+  background:var(--jade-soft);color:var(--jade-deep);
+  font-family:Georgia,serif;font-size:12px;display:flex;align-items:center;justify-content:center;
+}
+.board li:nth-child(-n+3)::before{background:var(--gold);color:#fff}
+.board .nm{color:var(--jade-deep);font-weight:600;flex:none}
+.board .df{color:var(--ink-soft);font-size:12.8px}
+.board .val{margin-left:auto;font-size:12px;color:var(--gold);font-family:Georgia,serif;flex:none}
+
+.timeline{position:relative;padding-left:22px;margin:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--jade),var(--line));
+}
+.timeline li{position:relative;padding:0 0 16px 0;margin:0}
+.timeline li::before{
+  content:"";position:absolute;left:-22px;top:7px;width:10px;height:10px;
+  border-radius:50%;background:#fff;border:2px solid var(--jade);
+}
+.timeline .yr{font-size:12.5px;color:var(--gold);font-family:Georgia,serif;letter-spacing:.05em}
+.timeline .tt{font-size:14px;color:var(--jade-deep);font-weight:600;display:block;line-height:1.5}
+.timeline .dd{font-size:12.8px;color:var(--ink-soft)}
+
+/* 无结果 */
+.no-result{
+  display:none;background:var(--gold-soft);border:1px dashed var(--gold);
+  border-radius:var(--radius-sm);padding:14px 18px;font-size:14px;color:#7a5518;
+  margin-bottom:18px;
+}
+.no-result.show{display:block}
+
+/* ============ 页尾 ============ */
+.site-footer{
+  margin-top:56px;background:var(--jade-deep);color:#c7ded7;
+  padding:44px 24px 24px;
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto}
+.footer-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.13)}
+@media(max-width:900px){.footer-top{grid-template-columns:1fr 1fr;gap:24px}}
+@media(max-width:560px){.footer-top{grid-template-columns:1fr}}
+.f-brand .brand-name{color:#fff;font-size:20px;letter-spacing:.14em}
+.f-brand p{font-size:13.5px;color:#9fc4ba;margin-top:10px;line-height:1.75;max-width:26em}
+.f-col h4{font-size:13px;letter-spacing:.14em;color:#eaf5f1;margin-bottom:12px;font-weight:600}
+.f-col ul{list-style:none;padding:0;margin:0}
+.f-col li{margin-bottom:7px}
+.f-col a{font-size:13.5px;color:#a9c9c0;font-family:system-ui,sans-serif}
+.f-col a:hover{color:#fff;text-decoration:none}
+.footer-bottom{
+  padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 24px;
+  font-size:12.5px;color:#8fb4aa;font-family:system-ui,sans-serif;line-height:1.7;
+}
+.footer-bottom .sep{opacity:.4}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce" role="status">
+    <span class="dot" aria-hidden="true"></span>
+    <span>本周新增 <strong>18 条</strong>穴位档案：手厥阴心包经 9 穴全部补齐，含内关、大陵取穴图解</span>
+    <a class="ann-more" href="#updates">查看更新 →</a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="通穴录首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" fill="none" stroke="#15695c" stroke-width="1.6"/>
+        <circle cx="20" cy="20" r="11" fill="none" stroke="#b4802f" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <path d="M20 4 L20 36 M4 20 L36 20" stroke="#15695c" stroke-width=".9" opacity=".55"/>
+        <circle cx="20" cy="20" r="3.4" fill="#15695c"/>
+        <circle cx="20" cy="9" r="1.9" fill="#b4802f"/>
+        <circle cx="31" cy="20" r="1.9" fill="#b4802f"/>
+        <circle cx="20" cy="31" r="1.9" fill="#b4802f"/>
+        <circle cx="9" cy="20" r="1.9" fill="#b4802f"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">通穴录</span>
+        <span class="brand-sub">MERIDIAN ARCHIVE</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#overview">经络概览</a>
+      <a href="#featured">穴位精选</a>
+      <a href="#updates">档案更新</a>
+      <a href="#categories">分类索引</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">入门路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#board">热门榜单</a>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <input type="search" id="siteSearch" placeholder="搜穴位 / 经络" aria-label="搜索穴位或经络名称">
+      </div>
+      <a class="btn-primary" href="#featured">查阅档案</a>
+    </div>
+  </header>
+
+  <nav class="channel-bar" aria-label="频道导航">
+    <a href="#featured">穴位精选</a>
+    <a href="#updates">档案更新</a>
+    <a href="#categories">分类索引</a>
+    <a href="#deep">深度解析</a>
+    <a href="#guide">入门路径</a>
+    <a href="#faq">常见问答</a>
+    <a href="#board">热门榜单</a>
+  </nav>
+</div>
+
+<!-- ============ 首屏 ============ -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow">十二正经 · 奇经八脉 · 取穴定位</span>
+      <h1>通穴录<span class="seal">经络</span></h1>
+      <p class="hero-lead">
+        以十二正经与奇经八脉为骨架，逐穴整理定位、归经、主治与配伍思路的检索型档案库。收录腧穴 361 个条目、经外奇穴 48 个，附循行图说与常用配穴对照，供中医专业学生、针灸推拿从业者与养生爱好者查阅比对。
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#featured">浏览精选穴位</a>
+        <a class="btn-ghost" href="#guide">从零开始的学习顺序</a>
+      </div>
+      <div class="hero-stats">
+        <div class="s"><span class="n">361</span><span class="l">正经腧穴</span></div>
+        <div class="s"><span class="n">48</span><span class="l">经外奇穴</span></div>
+        <div class="s"><span class="n">14</span><span class="l">经脉循行</span></div>
+        <div class="s"><span class="n">1,240</span><span class="l">配穴方案</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 400 400" role="presentation">
+        <defs>
+          <linearGradient id="gJade" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1a7d6c"/>
+            <stop offset="1" stop-color="#0d4a41"/>
+          </linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="168" fill="none" stroke="#cfe0da" stroke-width="1"/>
+        <circle cx="200" cy="200" r="140" fill="none" stroke="#cfe0da" stroke-width="1" stroke-dasharray="2 6"/>
+        <path d="M200 42 C 268 92, 320 138, 336 200 C 320 262, 268 308, 200 358 C 132 308, 80 262, 64 200 C 80 138, 132 92, 200 42 Z"
+              fill="none" stroke="url(#gJade)" stroke-width="2.2"/>
+        <path d="M200 78 C 248 116, 288 152, 300 200 C 288 248, 248 284, 200 322 C 152 284, 112 248, 100 200 C 112 152, 152 116, 200 78 Z"
+              fill="none" stroke="#b4802f" stroke-width="1.3" stroke-dasharray="5 5" opacity=".8"/>
+        <path d="M200 42 L200 358 M64 200 L336 200" stroke="#9dbdb4" stroke-width=".9" opacity=".65"/>
+        <path d="M104 104 L296 296 M296 104 L104 296" stroke="#9dbdb4" stroke-width=".7" opacity=".45"/>
+        <g fill="#15695c">
+          <circle cx="200" cy="78" r="6"/>
+          <circle cx="300" cy="200" r="6"/>
+          <circle cx="200" cy="322" r="6"/>
+          <circle cx="100" cy="200" r="6"/>
+        </g>
+        <g fill="#b4802f">
+          <circle cx="252" cy="118" r="4.5"/>
+          <circle cx="282" cy="200" r="4.5"/>
+          <circle cx="252" cy="282" r="4.5"/>
+          <circle cx="148" cy="282" r="4.5"/>
+          <circle cx="118" cy="200" r="4.5"/>
+          <circle cx="148" cy="118" r="4.5"/>
+        </g>
+        <circle cx="200" cy="200" r="26" fill="#e3efeb" stroke="#15695c" stroke-width="1.6"/>
+        <text x="200" y="197" text-anchor="middle" font-size="13" fill="#0d4a41" font-family="Georgia,serif">任</text>
+        <text x="200" y="212" text-anchor="middle" font-size="13" fill="#0d4a41" font-family="Georgia,serif">督</text>
+      </svg>
+      <span class="hero-tag t1">手太阴肺经 · 11 穴</span>
+      <span class="hero-tag t2">足阳明胃经 · 45 穴</span>
+      <span class="hero-tag t3">足三里 · 合土穴</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 主内容：左侧单栏布局 ============ -->
+<div class="layout">
+
+  <!-- 左侧频道导航 -->
+  <aside class="side-nav" aria-label="频道索引">
+    <h2>频道索引</h2>
+    <ul>
+      <li><a href="#overview">经络概览 <span class="cnt">361</span></a></li>
+      <li><a href="#featured">穴位精选 <span class="cnt">9</span></a></li>
+      <li><a href="#updates">档案更新 <span class="cnt">10</span></a></li>
+      <li><a href="#categories">分类索引 <span class="cnt">8</span></a></li>
+      <li><a href="#deep">深度解析 <span class="cnt">4</span></a></li>
+      <li><a href="#guide">入门路径 <span class="cnt">5</span></a></li>
+      <li><a href="#faq">常见问答 <span class="cnt">6</span></a></li>
+      <li><a href="#comments">同修点评 <span class="cnt">14</span></a></li>
+      <li><a href="#news">相关资讯 <span class="cnt">6</span></a></li>
+      <li><a href="#rec">延伸方向 <span class="cnt">8</span></a></li>
+      <li><a href="#board">热门榜单 <span class="cnt">8</span></a></li>
+    </ul>
+    <div class="side-note">
+      <strong>取穴前必读：</strong>同身寸以本人手指宽度为准，一夫法取四横指。骨度分寸定位须结合体位，仰卧与俯卧位取穴结果可能不同。
+    </div>
+  </aside>
+
+  <main>
+    <div class="no-result" id="noResult" role="alert">没有找到匹配的穴位或经络条目，试试「足三里」「内关」「手太阴」等关键词。</div>
+
+    <!-- 1. 主题领域概览 -->
+    <section class="section" id="overview">
+      <div class="sec-head">
+        <h2>经络与腧穴概览</h2>
+        <span class="sec-desc">通穴录 · 领域说明</span>
+      </div>
+      <div class="overview">
+        <p>
+          通穴录围绕中医经络学说整理腧穴资料。经络系统由十二正经、奇经八脉、十二经别、十五络脉与经筋皮部共同构成，其中十二正经是腧穴归经的主干，奇经八脉中的任督二脉因自身有独立穴位而常与十二正经并称十四经。十四经共载腧穴 361 个，另有经外奇穴若干，定位与主治各成体系。
+        </p>
+        <p>
+          腧穴按功能可分为十四经穴、经外奇穴与阿是穴三类。十四经穴有固定归经与名称，是配穴的基础；奇穴有固定位置但未归入经脉，如太阳穴、四缝穴、八邪穴；阿是穴则以压痛点为取穴依据，不设固定名称。学习时通常先掌握五输穴、原穴、络穴、郄穴、募穴、背俞穴这六类特定穴，因为临床配穴大量依赖它们的组合关系。
+        </p>
+        <p>
+          当前值得关注的具体方向有三处：一是手厥阴心包经与手少阴心经的对照学习，两经循行相近但主治侧重不同；二是足阳明胃经小腿段穴位的配伍应用，足三里、上巨虚、下巨虚、丰隆在消化系统与痰湿证中频繁同用；三是督脉与阳维脉交会穴的定位差异，大椎、风府、哑门在颈部取穴时的骨度分寸常有争议。
+        </p>
+        <div class="ov-grid">
+          <div class="ov-item"><b>特定穴六类</b><span>五输穴、原穴、络穴、郄穴、募穴、背俞穴，配穴逻辑的骨架</span></div>
+          <div class="ov-item"><b>循行与定位</b><span>骨度分寸、体表标志、同身寸三种定位法配合使用</span></div>
+          <div class="ov-item"><b>主治与配伍</b><span>近治、远治、特殊作用，配穴遵循局部加远端的组合原则</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="sec-head">
+        <h2>精选穴位档案</h2>
+        <span class="sec-desc">9 个高频查阅条目</span>
+      </div>
+      <div class="card-grid" id="featuredGrid">
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/zusanli-acu11/400/300" width="400" height="300" loading="lazy" alt="足三里穴小腿外侧定位示意图">
+            <span class="code">ST 36</span>
+          </div>
+          <div class="body">
+            <span class="type">足阳明胃经 · 合穴</span>
+            <h3>足三里</h3>
+            <p class="look">犊鼻下三寸，胫骨前嵴外一横指。胃经合土穴，主治范围覆盖胃脘胀满、呕吐泄泻与下肢痿痹，也是强壮保健常用穴，艾灸频次远高于针刺。</p>
+            <div class="tags"><span>合土穴</span><span>强壮要穴</span><span>脾胃调理</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">98</b></span><span>更新 12-02</span></div>
+          </div>
+        </article>
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/neiguan-acu07/400/300" width="400" height="300" loading="lazy" alt="内关穴腕横纹上两寸定位示意图">
+            <span class="code">PC 6</span>
+          </div>
+          <div class="body">
+            <span class="type">手厥阴心包经 · 络穴</span>
+            <h3>内关</h3>
+            <p class="look">腕掌侧横纹上二寸，掌长肌腱与桡侧腕屈肌腱之间。心包经络穴，通阴维脉，常用于心悸、胸闷与胃痛，晕车呕吐时按压此穴的实操记录最多。</p>
+            <div class="tags"><span>络穴</span><span>八脉交会</span><span>心胸疾患</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">95</b></span><span>更新 12-02</span></div>
+          </div>
+        </article>
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/hegu-acu03/400/300" width="400" height="300" loading="lazy" alt="合谷穴手背第一二掌骨间定位示意图">
+            <span class="code">LI 4</span>
+          </div>
+          <div class="body">
+            <span class="type">手阳明大肠经 · 原穴</span>
+            <h3>合谷</h3>
+            <p class="look">手背第一、二掌骨之间，约平第二掌骨桡侧中点。大肠经原穴，四总穴之一，「面口合谷收」的主治概括流传最广，孕妇慎用是必须标注的禁忌。</p>
+            <div class="tags"><span>原穴</span><span>四总穴</span><span>头面疾患</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">94</b></span><span>更新 11-29</span></div>
+          </div>
+        </article>
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/sanyinjiao-acu18/400/300" width="400" height="300" loading="lazy" alt="三阴交穴内踝上三寸定位示意图">
+            <span class="code">SP 6</span>
+          </div>
+          <div class="body">
+            <span class="type">足太阴脾经 · 交会穴</span>
+            <h3>三阴交</h3>
+            <p class="look">内踝尖上三寸，胫骨内侧缘后际。足三阴经交会穴，妇科与泌尿系统配穴出现频率极高，与关元、中极同用时需注意孕期禁忌与操作顺序。</p>
+            <div class="tags"><span>交会穴</span><span>妇科常用</span><span>脾肝肾同调</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">92</b></span><span>更新 11-30</span></div>
+          </div>
+        </article>
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/dazhui-acu26/400/300" width="400" height="300" loading="lazy" alt="大椎穴第七颈椎棘突下定位示意图">
+            <span class="code">DU 14</span>
+          </div>
+          <div class="body">
+            <span class="type">督脉 · 交会穴</span>
+            <h3>大椎</h3>
+            <p class="look">第七颈椎棘突下凹陷中。督脉与手足三阳经交会处，退热与解表配穴的核心，低头时棘突最高点定位法在实际操作中比骨度分寸更常用。</p>
+            <div class="tags"><span>督脉</span><span>诸阳之会</span><span>退热解表</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">88</b></span><span>更新 11-28</span></div>
+          </div>
+        </article>
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/fenglong-acu21/400/300" width="400" height="300" loading="lazy" alt="丰隆穴小腿外侧络穴定位示意图">
+            <span class="code">ST 40</span>
+          </div>
+          <div class="body">
+            <span class="type">足阳明胃经 · 络穴</span>
+            <h3>丰隆</h3>
+            <p class="look">外踝尖上八寸，条口穴外一横指。胃经络穴，化痰要穴的代表，与中脘、足三里组成的三穴方案在痰湿体质调理记录中出现最多。</p>
+            <div class="tags"><span>络穴</span><span>化痰要穴</span><span>痰湿体质</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">85</b></span><span>更新 11-27</span></div>
+          </div>
+        </article>
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/taichong-acu33/400/300" width="400" height="300" loading="lazy" alt="太冲穴足背第一二跖骨间定位示意图">
+            <span class="code">LR 3</span>
+          </div>
+          <div class="body">
+            <span class="type">足厥阴肝经 · 输穴</span>
+            <h3>太冲</h3>
+            <p class="look">足背第一、二跖骨结合部前方凹陷中。肝经输穴与原穴，平肝息风的常用起点，与合谷同用构成「四关」组合，是情绪紧张类配穴的高频搭配。</p>
+            <div class="tags"><span>输穴</span><span>原穴</span><span>四关组合</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">83</b></span><span>更新 11-25</span></div>
+          </div>
+        </article>
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/guanyuan-acu42/400/300" width="400" height="300" loading="lazy" alt="关元穴下腹部任脉定位示意图">
+            <span class="code">RN 4</span>
+          </div>
+          <div class="body">
+            <span class="type">任脉 · 小肠募穴</span>
+            <h3>关元</h3>
+            <p class="look">前正中线脐下三寸。小肠募穴，任脉与足三阴经交会，艾灸温补记录集中于此穴，操作时需明确排空膀胱与灸量控制的次序。</p>
+            <div class="tags"><span>募穴</span><span>温补要穴</span><span>下焦调理</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">81</b></span><span>更新 11-24</span></div>
+          </div>
+        </article>
+
+        <article class="acu-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/weizhong-acu55/400/300" width="400" height="300" loading="lazy" alt="委中穴腘窝横纹中点定位示意图">
+            <span class="code">BL 40</span>
+          </div>
+          <div class="body">
+            <span class="type">足太阳膀胱经 · 合穴</span>
+            <h3>委中</h3>
+            <p class="look">腘横纹中点，股二头肌腱与半腱肌腱之间。膀胱经合土穴，「腰背委中求」的四总穴之一，腰腿痛配穴常以此穴作为远端主穴。</p>
+            <div class="tags"><span>合土穴</span><span>四总穴</span><span>腰背疾患</span></div>
+            <div class="meta"><span>查阅热度 <b class="heat">79</b></span><span>更新 11-22</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. 最新更新 -->
+    <section class="section" id="updates">
+      <div class="sec-head">
+        <h2>档案更新动态</h2>
+        <span class="sec-desc">近 10 条</span>
+      </div>
+      <div class="update-list">
+        <ul>
+          <li><span class="time">12-03</span><span class="name">大陵穴</span><span class="brief">补齐心包经第 7 穴，新增腕横纹三穴对照表与骨度分寸标注。</span></li>
+          <li><span class="time">12-03</span><span class="name">手厥阴心包经</span><span class="brief">循行图说重绘完成，天池至中冲 9 穴全部上线。</span></li>
+          <li><span class="time">12-02</span><span class="name">足三里</span><span class="brief">补充艾灸频次与灸量控制的实操记录，修订犊鼻定位描述。</span></li>
+          <li><span class="time">12-02</span><span class="name">内关穴</span><span class="brief">新增晕车按压操作步骤，附腕部解剖层次示意。</span></li>
+          <li><span class="time">12-01</span><span class="name">八脉交会穴</span><span class="brief">八穴配对关系表更新，补入公孙配内关的主治条目。</span></li>
+          <li><span class="time">11-30</span><span class="name">三阴交</span><span class="brief">孕期禁忌标注改为醒目提示，并补充与合谷同用的注意事项。</span></li>
+          <li><span class="time">11-29</span><span class="name">合谷</span><span class="brief">四总穴主治概括条目重写，加入面口部配穴示例三则。</span></li>
+          <li><span class="time">11-28</span><span class="name">大椎</span><span class="brief">新增低头棘突定位法图解，与骨度分寸法并列呈现。</span></li>
+          <li><span class="time">11-27</span><span class="name">丰隆</span><span class="brief">化痰配穴方案补录 6 组，含中脘、足三里的组合说明。</span></li>
+          <li><span class="time">11-26</span><span class="name">经外奇穴索引</span><span class="brief">四缝、八邪、太阳三穴条目合并为奇穴专题，共 48 条。</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="section" id="categories">
+      <div class="sec-head">
+        <h2>按经脉分类索引</h2>
+        <span class="sec-desc">8 个方向</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#featured"><b>手太阴肺经</b><span>11 穴 · 尺泽、列缺、太渊</span></a>
+        <a class="cat-item" href="#featured"><b>足阳明胃经</b><span>45 穴 · 足三里、丰隆、天枢</span></a>
+        <a class="cat-item" href="#featured"><b>手厥阴心包经</b><span>9 穴 · 内关、大陵、劳宫</span></a>
+        <a class="cat-item" href="#featured"><b>足太阳膀胱经</b><span>67 穴 · 委中、肾俞、肺俞</span></a>
+        <a class="cat-item" href="#featured"><b>任脉</b><span>24 穴 · 关元、气海、中脘</span></a>
+        <a class="cat-item" href="#featured"><b>督脉</b><span>28 穴 · 大椎、百会、命门</span></a>
+        <a class="cat-item" href="#featured"><b>特定穴六类</b><span>五输、原、络、郄、募、背俞</span></a>
+        <a class="cat-item" href="#featured"><b>经外奇穴</b><span>48 穴 · 太阳、四缝、八邪</span></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="section" id="deep">
+      <div class="sec-head">
+        <h2>深度解析：特定穴的配穴逻辑</h2>
+        <span class="sec-desc">约 460 字</span>
+      </div>
+      <div class="deep">
+        <p>
+          腧穴数量虽多，真正决定配穴质量的往往是特定穴之间的关系。掌握六类特定穴的取用条件，比记住单个穴位的主治清单更能提高判断准确度。以下按实际查阅中最常遇到的四个问题展开。
+        </p>
+
+        <h3>五输穴与季节、脏象的对应</h3>
+        <p>
+          十二经各有井、荥、输、经、合五穴，从四肢末端向肘膝方向排列。传统上有「井主心下满、荥主身热、输主体重节痛、经主喘咳寒热、合主逆气而泄」的主治归纳。实际使用时，合穴多用于腑病与气逆，如足三里、委中、曲池；输穴多用于关节疼痛与脏病，如太冲、太溪。需要注意的是，五输穴的五行属性按「阴经井木、阳经井金」的规则排布，配穴时阴阳经同一位置的属性并不相同。
+        </p>
+
+        <h3>原穴与络穴的表里配合</h3>
+        <p>
+          原穴是脏腑原气留止之处，络穴是表里两经联络之处，两者常配对使用，称为原络配穴。例如肺经原穴太渊配大肠经络穴偏历，或大肠经原穴合谷配肺经络穴列缺，用于表里同病的情况。判断顺序通常是：先辨病位在脏还是在腑，再决定以原穴为主还是以络穴为主。
+        </p>
+
+        <h3>郄穴与募穴的急缓分工</h3>
+        <ul>
+          <li><b>郄穴</b>多用于急性发作，如胃痛取梁丘、心胸闷痛取郄门、咯血取孔最，特点是反应快、定位相对固定。</li>
+          <li><b>募穴</b>位于胸腹部，直接对应脏腑，如中脘配胃、天枢配大肠、关元配小肠，多用于慢性调理。</li>
+          <li>两者同用时，一般先取郄穴缓解当下症状，再以募穴配合背俞穴做后续调整。</li>
+        </ul>
+
+        <h3>背俞穴与腹募穴的前后呼应</h3>
+        <p>
+          背俞穴位于背部膀胱经第一侧线，腹募穴位于胸腹部，同一脏腑的俞穴与募穴常前后同用，称为俞募配穴。肺病取肺俞配中府，肝病取肝俞配期门，脾胃问题取脾俞、胃俞配中脘、章门。这种前后组合在实操中需要区分体位与操作顺序，俯卧位与仰卧位切换会影响留针与施灸的衔接。
+        </p>
+        <p>
+          以上四组关系并非孤立使用。临床配穴常见做法是：以原穴或输穴确定脏腑归属，用络穴处理表里传变，再以郄穴应对急性表现，最后用俞募穴收尾。理解这一层次，比单纯扩大穴位记忆量更有效。
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. 体验指南 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <h2>学习与查阅路径</h2>
+        <span class="sec-desc">5 个递进阶段</span>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>先建立经脉走向的整体印象</b>
+          <p>从手太阴肺经起，按十二正经流注次序走一遍循行路线，不求记住穴位，只求知道每条经从哪起到哪止、经过哪些体表标志。这一阶段建议配合骨度分寸表同步看。</p>
+        </div>
+        <div class="step">
+          <b>再锁定每条经的常用穴</b>
+          <p>十二正经共 361 穴，但高频查阅的通常只有 60 至 80 个。优先掌握五输穴、原穴、络穴与四总穴，这些条目覆盖了大部分配穴场景，投入产出比最高。</p>
+        </div>
+        <div class="step">
+          <b>用特定穴关系替代死记主治</b>
+          <p>与其逐条背诵主治清单，不如掌握原络配穴、俞募配穴、郄穴应急这三条主线。看到一个新穴位时，先判断它属于哪类特定穴，再推它的配伍方向。</p>
+        </div>
+        <div class="step">
+          <b>对照定位图做体表确认</b>
+          <p>定位错误是查阅中最常见的失误。同身寸、骨度分寸、体表标志三种方法要交叉验证，尤其是颈部、腕踝部这些骨度分寸争议较多的区域，建议同时看两种以上定位描述。</p>
+        </div>
+        <div class="step">
+          <b>判断一个条目是否值得深入</b>
+          <p>看三点：归经是否明确、定位是否有两种以上方法互证、主治是否列出具体配伍而非泛泛而谈。三点齐备的条目才适合作为进一步学习的锚点，缺项的条目先标记待查。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <span class="sec-desc">6 个高频问题</span>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>足三里和内关在配穴上有什么区别？</summary>
+          <div class="ans">足三里属胃经合土穴，作用偏向下焦与脾胃，主治胃脘胀满、泄泻、下肢痿痹，也作强壮保健用；内关属心包经络穴，通阴维脉，作用偏向上焦与心胸，主治心悸、胸闷、恶心呕吐。两者可以同用，但起点不同：前者从消化系统切入，后者从心胸与气机切入。</div>
+        </details>
+        <details>
+          <summary>第一次接触经络穴位，从哪个条目开始看比较好？</summary>
+          <div class="ans">建议从手太阴肺经的中府、尺泽、列缺三个穴位入手。这条经循行路线清晰，穴位数量适中，且列缺作为络穴能与大肠经形成表里对照，便于理解原络关系。掌握后再扩展到足阳明胃经，胃经穴位多但定位标志明显。</div>
+        </details>
+        <details>
+          <summary>同身寸和骨度分寸定位，哪个更可靠？</summary>
+          <div class="ans">两者互为补充。同身寸以本人手指宽度为单位，适合四肢与躯干的粗略定位，操作快但精度有限；骨度分寸按人体固定比例折算，精度更高，但需要明确体位与起止点。实际查阅时建议先用骨度分寸确定大致区域，再用同身寸微调，颈部与腕踝部尤其需要交叉验证。</div>
+        </details>
+        <details>
+          <summary>经外奇穴和十四经穴有什么本质区别？</summary>
+          <div class="ans">十四经穴有固定的归经、名称与定位，是配穴体系的基础；经外奇穴有固定位置与名称，但未归入十四经，主治往往更专一，如四缝穴针对小儿疳积、八邪穴针对手指肿痛。阿是穴则连固定位置都没有，以压痛点为依据，三者不能混为一谈。</div>
+        </details>
+        <details>
+          <summary>背俞穴和腹募穴一般怎么搭配使用？</summary>
+          <div class="ans">同一脏腑的俞穴与募穴常前后同用，肺病取肺俞配中府，脾胃问题取脾俞、胃俞配中脘、章门。搭配时需要区分体位与操作顺序，俯卧位取背俞、仰卧位取腹募，两者切换会影响留针与施灸的衔接，因此方案设计时要提前排好次序。</div>
+        </details>
+        <details>
+          <summary>哪些穴位在特定人群中有明确禁忌？</summary>
+          <div class="ans">合谷与三阴交在孕期属于慎用或禁用范围，这是查阅时最需要注意的两条。此外，囟会等婴幼儿头部穴位、以及靠近大血管与脏器的穴位，在操作深度上有明确限制。凡条目中出现禁忌标注，建议先确认适用人群再继续阅读配伍部分。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8. 用户评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <h2>同修点评</h2>
+        <span class="sec-desc">14 条近期留言</span>
+      </div>
+      <div class="comments">
+        <div class="cmt"><div class="who"><span class="avatar">林</span><span class="nick">林间艾草</span><span class="when">12-03</span></div>足三里的灸量说明写得比其他地方清楚，尤其是每次 10 到 15 分钟的区间，实际操作时心里有底了。</div>
+        <div class="cmt"><div class="who"><span class="avatar">周</span><span class="nick">周子衡</span><span class="when">12-02</span></div>内关按压止晕车的步骤很实用，但希望能补一句按压力度的描述，现在只写了方向没说力度。</div>
+        <div class="cmt"><div class="who"><span class="avatar">陈</span><span class="nick">陈墨白</span><span class="when">12-02</span></div>原络配穴那一段讲得比我教材上的还明白，太渊配偏历的例子一下就串起来了。</div>
+        <div class="cmt"><div class="who"><span class="avatar">苏</span><span class="nick">苏叶微凉</span><span class="when">12-01</span></div>三阴交的孕期提示放在最前面是对的，之前看别的资料要翻到最底下才看到禁忌。</div>
+        <div class="cmt"><div class="who"><span class="avatar">吴</span><span class="nick">吴门针客</span><span class="when">12-01</span></div>大椎的低头定位法确实比骨度分寸好用，不过颈短的人棘突不明显，还是要摸两次确认。</div>
+        <div class="cmt"><div class="who"><span class="avatar">郑</span><span class="nick">郑小满</span><span class="when">11-30</span></div>丰隆化痰那组配穴我照着查了中脘和足三里，三个穴的关系终于理清楚了。</div>
+        <div class="cmt"><div class="who"><span class="avatar">何</span><span class="nick">何处春江</span><span class="when">11-30</span></div>整体还行，就是八脉交会穴那张配对表更新后字号有点小，手机上看着费劲。</div>
+        <div class="cmt"><div class="who"><span class="avatar">许</span><span class="nick">许砚秋</span><span class="when">11-29</span></div>合谷的四总穴主治概括重写后准确多了，原来那句「面口合谷收」后面没解释，现在补上了范围。</div>
+        <div class="cmt"><div class="who"><span class="avatar">方</span><span class="nick">方寸山房</span><span class="when">11-28</span></div>建议把委中和承山放在一起做腰背对照，这两个在腰腿痛配穴里经常同时出现。</div>
+        <div class="cmt"><div class="who"><span class="avatar">黄</span><span class="nick">黄庭旧客</span><span class="when">11-28</span></div>郄穴应急那几条列得很实在，梁丘、郄门、孔最的对应症状写得很具体，不像有些资料只写「急性病」。</div>
+        <div class="cmt"><div class="who"><span class="avatar">沈</span><span class="nick">沈听雨</span><span class="when">11-27</span></div>太冲和合谷的四关组合能不能加个操作次序说明，现在只说同用，没说先后。</div>
+        <div class="cmt"><div class="who"><span class="avatar">韩</span><span class="nick">韩山石</span><span class="when">11-26</span></div>经外奇穴合并成专题后好找多了，四缝和八邪原来分散在两处，现在一次能看全。</div>
+        <div class="cmt"><div class="who"><span class="avatar">罗</span><span class="nick">罗浮生</span><span class="when">11-25</span></div>关元的灸量控制那段实用，但排空膀胱的操作顺序建议再往前放，现在夹在中间不太显眼。</div>
+        <div class="cmt"><div class="who"><span class="avatar">叶</span><span class="nick">叶知秋</span><span class="when">11-24</span></div>入门路径的五步顺序合理，先走经脉再锁常用穴这个思路，比一上来背主治清单高效。</div>
+      </div>
+    </section>
+
+    <!-- 9. 相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <h2>相关资讯</h2>
+        <span class="sec-desc">6 条近期动态</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/xinbaojing-zixun61/600/400" width="600" height="400" loading="lazy" alt="手厥阴心包经循行图说更新配图">
+          <div>
+            <h3>手厥阴心包经九穴档案全部补齐</h3>
+            <div class="date">2026-12-03</div>
+            <p>天池至中冲九个穴位完成定位复核，新增腕横纹三穴（大陵、神门、太渊）对照表，供手三阴经交叉查阅。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/bamaihuijiao62/600/400" width="600" height="400" loading="lazy" alt="八脉交会穴配对关系表修订配图">
+          <div>
+            <h3>八脉交会穴配对表修订，公孙配内关条目扩容</h3>
+            <div class="date">2026-12-01</div>
+            <p>八组交会配对的对应主治重新梳理，公孙配内关、后溪配申脉两组补充了具体适用症状与操作次序说明。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/sanyinjiao-jin63/600/400" width="600" height="400" loading="lazy" alt="三阴交孕期禁忌标注调整配图">
+          <div>
+            <h3>孕期禁忌标注统一前置，涉及合谷、三阴交等七穴</h3>
+            <div class="date">2026-11-30</div>
+            <p>合谷、三阴交、昆仑、至阴等七个穴位的禁忌提示统一移到条目顶部，避免查阅者遗漏关键安全信息。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/sizongxue64/600/400" width="600" height="400" loading="lazy" alt="四总穴主治条目重写配图">
+          <div>
+            <h3>四总穴主治条目重写，加入具体配穴示例</h3>
+            <div class="date">2026-11-29</div>
+            <p>足三里、委中、列缺、合谷四穴的主治概括从口诀式改写为分症候描述，每穴附三则配穴示例。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/qixue-zhuanti65/600/400" width="600" height="400" loading="lazy" alt="经外奇穴专题索引合并配图">
+          <div class="date">2026-11-26</div>
+            <h3>经外奇穴专题合并，48 个条目统一索引</h3>
+            <p>太阳、四缝、八邪、十宣等奇穴从分散条目合并为专题，按头面、躯干、四肢三段重新编排检索顺序。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/gudu-fencun66/600/400" width="600" height="400" loading="lazy" alt="骨度分寸争议区域整理配图">
+          <div>
+            <h3>骨度分寸争议区域整理：颈部与腕踝部优先复核</h3>
+            <div class="date">2026-11-23</div>
+            <p>整理出定位争议较多的 12 个穴位，标注两种以上常见定位描述，建议查阅时交叉验证后再作判断。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. 相关推荐 -->
+    <section class="section" id="rec">
+      <div class="sec-head">
+        <h2>延伸方向</h2>
+        <span class="sec-desc">8 个可继续查阅的主题</span>
+      </div>
+      <div class="rec-tags">
+        <a href="#deep"><i>◆</i>五输穴五行属性对照</a>
+        <a href="#deep"><i>◆</i>原络配穴表里关系</a>
+        <a href="#deep"><i>◆</i>俞募配穴前后呼应</a>
+        <a href="#featured"><i>◆</i>四总穴主治范围</a>
+        <a href="#categories"><i>◆</i>任督二脉交会穴</a>
+        <a href="#guide"><i>◆</i>骨度分寸折算方法</a>
+        <a href="#faq"><i>◆</i>阿是穴取穴依据</a>
+        <a href="#categories"><i>◆</i>经外奇穴专题索引</a>
+      </div>
+    </section>
+
+    <!-- 11. 补充板块：热门榜单 + 时间线 -->
+    <section class="section" id="board">
+      <div class="sec-head">
+        <h2>热门榜单与经脉时间线</h2>
+        <span class="sec-desc">查阅热度 · 流注次序</span>
+      </div>
+      <div class="two-col">
+        <div class="board">
+          <h3>本周查阅热度榜</h3>
+          <ol>
+            <li><span class="nm">足三里</span><span class="df">合土穴 · 脾胃调理</span><span class="val">98</span></li>
+            <li><span class="nm">内关</span><span class="df">络穴 · 心胸疾患</span><span class="val">95</span></li>
+            <li><span class="nm">合谷</span><span class="df">原穴 · 头面疾患</span><span class="val">94</span></li>
+            <li><span class="nm">三阴交</span><span class="df">交会穴 · 妇科常用</span><span class="val">92</span></li>
+            <li><span class="nm">大椎</span><span class="df">督脉 · 退热解表</span><span class="val">88</span></li>
+            <li><span class="nm">丰隆</span><span class="df">络穴 · 化痰要穴</span><span class="val">85</span></li>
+            <li><span class="nm">太冲</span><span class="df">输穴 · 四关组合</span><span class="val">83</span></li>
+            <li><span class="nm">委中</span><span class="df">合土穴 · 腰背疾患</span><span class="val">79</span></li>
+          </ol>
+        </div>
+        <div class="board">
+          <h3>十二正经流注次序</h3>
+          <ul class="timeline">
+            <li><span class="yr">寅时 · 03—05</span><span class="tt">手太阴肺经</span><span class="dd">中府起，少商止，共 11 穴</span></li>
+            <li><span class="yr">卯时 · 05—07</span><span class="tt">手阳明大肠经</span><span class="dd">商阳起，迎香止，共 20 穴</span></li>
+            <li><span class="yr">辰时 · 07—09</span><span class="tt">足阳明胃经</span><span class="dd">承泣起，厉兑止，共 45 穴</span></li>
+            <li><span class="yr">巳时 · 09—11</span><span class="tt">足太阴脾经</span><span class="dd">隐白起，大包止，共 21 穴</span></li>
+            <li><span class="yr">午时 · 11—13</span><span class="tt">手少阴心经</span><span class="dd">极泉起，少冲止，共 9 穴</span></li>
+            <li><span class="yr">未时 · 13—15</span><span class="tt">手太阳小肠经</span><span class="dd">少泽起，听宫止，共 19 穴</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ============ 页尾 ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="f-brand">
+        <span class="brand-name">通穴录</span>
+        <p>以十四经为骨架的腧穴检索档案库，整理定位、归经、主治与配伍思路，供中医专业学习与日常查阅使用。所载内容为学习资料，不构成诊疗建议。</p>
+      </div>
+      <div class="f-col">
+        <h4>经脉索引</h4>
+        <ul>
+          <li><a href="#categories">手太阴肺经</a></li>
+          <li><a href="#categories">足阳明胃经</a></li>
+          <li><a href="#categories">手厥阴心包经</a></li>
+          <li><a href="#categories">足太阳膀胱经</a></li>
+          <li><a href="#categories">任脉与督脉</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>学习栏目</h4>
+        <ul>
+          <li><a href="#overview">经络概览</a></li>
+          <li><a href="#deep">特定穴配穴逻辑</a></li>
+          <li><a href="#guide">查阅与学习路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#board">流注次序表</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>更新与社区</h4>
+        <ul>
+          <li><a href="#updates">档案更新动态</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#comments">同修点评</a></li>
+          <li><a href="#rec">延伸方向</a></li>
+          <li><a href="#featured">精选穴位档案</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>通穴录 · 经络穴位档案库</span>
+      <span class="sep">|</span>
+      <span>共收录正经腧穴 361 条、经外奇穴 48 条、配穴方案 1,240 组</span>
+      <span class="sep">|</span>
+      <span>内容为学习整理，穴位操作请在专业指导下进行</span>
+      <span class="sep">|</span>
+      <span>© 2026 通穴录</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var noResult = document.getElementById('noResult');
+  var grid = document.getElementById('featuredGrid');
+  if(!input || !grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.acu-card'));
+  var lists = Array.prototype.slice.call(document.querySelectorAll('.update-list li, .cat-item, .board li'));
+
+  function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+
+  function run(){
+    var q = norm(input.value);
+    var hit = 0;
+    cards.forEach(function(c){
+      var t = norm(c.textContent);
+      var ok = !q || t.indexOf(q) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    lists.forEach(function(el){
+      var t = norm(el.textContent);
+      el.style.display = (!q || t.indexOf(q) !== -1) ? '' : 'none';
+    });
+    if(q && hit === 0){
+      noResult.classList.add('show');
+      noResult.textContent = '没有找到匹配「' + input.value + '」的条目，试试「足三里」「内关」「手太阴」等关键词。';
+    }else{
+      noResult.classList.remove('show');
+    }
+  }
+
+  input.addEventListener('input', run);
+  input.addEventListener('search', run);
+})();
+</script>
+</body>
+      </html>
